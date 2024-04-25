@@ -1,6 +1,7 @@
 # EMURAL wiki documentation
 ## About the EMURAL project
 ## "Ural" computer
+![Ural computer in the museum](https://upload.wikimedia.org/wikipedia/commons/6/69/Ural-1_front_view.jpg)
 ## Using the emulator
 ### Installation and run
 ### Getting started
