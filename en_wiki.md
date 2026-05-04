@@ -1,6 +1,6 @@
 # EMURAL wiki documentation
 
-## [[Books]]
+## [[Books|en_books]]
 
 ## About the EMURAL project
 ## "Ural" computer
