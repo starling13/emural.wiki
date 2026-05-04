@@ -1,1 +1,1 @@
-Ural: 1950s computer, based on vaccuum tubes from USSR
+Copyright (C) 2013-2026 Andrey V. Skvortsov <starling13@gmail.com>
