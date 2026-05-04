@@ -1,4 +1,5 @@
 # Документация wiki EMURAL
+## [[Книги|ru_books]]
 ## О проекте EMURAL
 ## Компьютер "Урал" ("Урал-1")
 ![Ural computer in the museum](https://upload.wikimedia.org/wikipedia/commons/6/69/Ural-1_front_view.jpg)
